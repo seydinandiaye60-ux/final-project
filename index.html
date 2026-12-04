@@ -1,0 +1,463 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>URBAN VAULT | Premium Streetwear</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            color: #171717;
+            background-color: #ffffff;
+        }
+
+        /* NAVBAR */
+        header {
+            width: 100%;
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #ffffff;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: 800;
+            letter-spacing: 2px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #171717;
+            margin-left: 30px;
+            font-size: 13px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #888;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            min-height: 600px;
+            background:
+                linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
+                url('https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=1800&q=85');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            padding: 0 10%;
+            color: white;
+        }
+
+        .hero-content {
+            max-width: 600px;
+        }
+
+        .hero-content p {
+            font-size: 13px;
+            letter-spacing: 4px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-size: 65px;
+            line-height: 1.1;
+            font-weight: 800;
+            margin-bottom: 25px;
+        }
+
+        .hero-content a {
+            display: inline-block;
+            padding: 15px 35px;
+            background: white;
+            color: black;
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        .hero-content a:hover {
+            background: black;
+            color: white;
+        }
+
+        /* ABOUT SECTION */
+        .about {
+            padding: 90px 10%;
+            text-align: center;
+        }
+
+        .section-title {
+            font-size: 32px;
+            font-weight: 800;
+            margin-bottom: 20px;
+        }
+
+        .about p {
+            max-width: 700px;
+            margin: auto;
+            color: #666;
+            font-size: 14px;
+            line-height: 2;
+        }
+
+        /* COLLECTION SECTION */
+        .collection {
+            padding: 60px 8% 100px;
+            background: #f7f7f7;
+            text-align: center;
+        }
+
+        .collection-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-top: 45px;
+        }
+
+        .product {
+            background: white;
+            text-align: left;
+            transition: 0.3s;
+        }
+
+        .product:hover {
+            transform: translateY(-7px);
+        }
+
+        .product img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .product-info {
+            padding: 20px;
+        }
+
+        .product-info h3 {
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+
+        .product-info p {
+            color: #777;
+            font-size: 13px;
+        }
+
+        /* PROMOTION SECTION */
+        .promotion {
+            padding: 85px 10%;
+            background: #171717;
+            color: white;
+            text-align: center;
+        }
+
+        .promotion h2 {
+            font-size: 35px;
+            margin-bottom: 15px;
+        }
+
+        .promotion p {
+            color: #ccc;
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+
+        .promotion a {
+            display: inline-block;
+            padding: 14px 30px;
+            background: white;
+            color: black;
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .promotion a:hover {
+            background: #ccc;
+        }
+
+        /* TESTIMONIALS */
+        .testimonials {
+            padding: 90px 10%;
+            text-align: center;
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .testimonial {
+            padding: 30px;
+            background: #f7f7f7;
+        }
+
+        .testimonial p {
+            font-size: 13px;
+            line-height: 1.8;
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        .testimonial h4 {
+            font-size: 13px;
+        }
+
+        /* FOOTER */
+        footer {
+            padding: 45px 8%;
+            background: #111;
+            color: white;
+            text-align: center;
+        }
+
+        footer h2 {
+            font-size: 22px;
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+        }
+
+        footer p {
+            color: #aaa;
+            font-size: 12px;
+            margin-bottom: 15px;
+        }
+
+        footer a {
+            color: white;
+            text-decoration: none;
+            font-size: 13px;
+            margin: 0 10px;
+        }
+
+        .copyright {
+            margin-top: 30px;
+            font-size: 11px;
+            color: #777;
+        }
+
+        /* RESPONSIVE DESIGN */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav a {
+                margin: 0 8px;
+                font-size: 11px;
+            }
+
+            .hero {
+                min-height: 500px;
+                padding: 0 7%;
+            }
+
+            .hero h1 {
+                font-size: 42px;
+            }
+
+            .collection-grid,
+            .testimonial-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .product img {
+                height: 400px;
+            }
+
+            .section-title {
+                font-size: 26px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header>
+        <div class="logo">URBAN VAULT.</div>
+
+        <nav>
+            <a href="#home">HOME</a>
+            <a href="#about">ABOUT</a>
+            <a href="#collection">COLLECTION</a>
+            <a href="#contact">CONTACT</a>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p>WELCOME TO URBAN VAULT</p>
+            <h1>DEFINE YOUR STYLE.</h1>
+            <a href="#collection">EXPLORE COLLECTION</a>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+        <h2 class="section-title">MORE THAN FASHION.</h2>
+
+        <p>
+            Urban Vault is a modern streetwear destination created
+            for individuals who express themselves through fashion.
+            We believe style is more than what you wear.
+            It is an identity, an attitude and a lifestyle.
+            Discover unique pieces and elevate your everyday look.
+        </p>
+    </section>
+
+    <!-- COLLECTION SECTION -->
+    <section class="collection" id="collection">
+
+        <h2 class="section-title">OUR COLLECTION</h2>
+        <p>Discover the latest pieces from our collection.</p>
+
+        <div class="collection-grid">
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=85"
+                alt="Minimalist streetwear t-shirt">
+
+                <div class="product-info">
+                    <h3>ESSENTIAL T-SHIRTS</h3>
+                    <p>Simple. Clean. Timeless.</p>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=700&q=85"
+                alt="Premium fashion jacket">
+
+                <div class="product-info">
+                    <h3>PREMIUM JACKETS</h3>
+                    <p>Make every outfit count.</p>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=85"
+                alt="Modern streetwear sneakers">
+
+                <div class="product-info">
+                    <h3>URBAN SNEAKERS</h3>
+                    <p>Step into your own style.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROMOTION SECTION -->
+    <section class="promotion">
+        <h2>YOUR STYLE. YOUR RULES.</h2>
+
+        <p>
+            Discover your next favorite look.
+            Be different. Be original.
+        </p>
+
+        <a href="#collection">DISCOVER MORE</a>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section class="testimonials">
+
+        <h2 class="section-title">WHAT PEOPLE SAY</h2>
+
+        <div class="testimonial-grid">
+
+            <div class="testimonial">
+                <p>
+                    "Amazing quality and a very clean style.
+                    Definitely one of my favorite fashion destinations."
+                </p>
+                <h4>— SEYDINA N.</h4>
+            </div>
+
+            <div class="testimonial">
+                <p>
+                    "I love the simplicity and the unique pieces.
+                    Urban Vault understands streetwear."
+                </p>
+                <h4>— MOHAMED N.</h4>
+            </div>
+
+            <div class="testimonial">
+                <p>
+                    "Great style, great identity and amazing fashion inspiration."
+                </p>
+                <h4>— FADEL N.</h4>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+
+<!-- FOOTER -->
+<footer id="contact">
+
+    <h2>URBAN VAULT.</h2>
+
+    <p>Discover your style. Express your identity.</p>
+
+    <div class="contact-info">
+        <h3>GET IN TOUCH</h3>
+
+        <p>
+            Email:
+            <a href="mailto:seydinandiaye60@gmail.com">
+                seydinandiaye60@gmail.com
+            </a>
+        </p>
+
+        <p>
+            WhatsApp:
+            <a href="https://wa.me/221783815376" target="_blank">
+                +221 78 381 53 76
+            </a>
+        </p>
+    </div>
+
+    <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#collection">Collection</a>
+    </div>
+
+    <p class="copyright">
+        © 2026 URBAN VAULT. All Rights Reserved.
+    </p>
+
+</footer>
+
+
+</body>
+</html>
